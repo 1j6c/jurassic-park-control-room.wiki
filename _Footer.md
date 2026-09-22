@@ -1,0 +1,1 @@
+Fan project. No assets from the film. MIT license. [Repository](https://github.com/1j6c/jurassic-park-control-room) · [Report a bug](https://github.com/1j6c/jurassic-park-control-room/issues/new/choose)
